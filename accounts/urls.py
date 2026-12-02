@@ -15,8 +15,10 @@ from .views import (
     DeleteAccountView,ChangePasswordView,user_list,user_detail,common_dashboard,browse_skills,ExchangeRequestClearView,
     GenerateCompletionCodeView,SubmitCompletionCodeView,CompleteExchangeRequestView,ConfirmCompletionCodeView,CategoryListCreateView,CategoryDetailView
 )
+from rest_framework_simplejwt.views import TokenObtainPairView
 urlpatterns = [
     path('register/', RegisterView, name='register'),
+    path('login/', TokenObtainPairView.as_view(), name='token_obtain_pair'),
     path('skills/', SkillListCreateView, name='skill-list-create'),
     path('skills/<int:pk>/approve/', SkillApprovalView, name='skill-approve'),
     path('check-role/', CheckRoleView, name='check-role'),

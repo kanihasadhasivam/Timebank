@@ -1,0 +1,170 @@
+
+.credits-container {
+    padding: 30px;
+    min-height: 100vh;
+    background: #f5f7fb;
+}
+
+.credits-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.credits-header h2 {
+    color: #243247;
+    font-size: 28px;
+}
+
+.credits-header button {
+    padding: 10px 18px;
+    background: #243247;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.credits-header button:hover {
+    background: #344a66;
+}
+
+.credits-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-bottom: 35px;
+}
+
+.credit-card {
+    padding: 25px;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+    border-left: 5px solid #64748b;
+}
+
+.credit-card h3 {
+    color: #64748b;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.credit-card h1 {
+    font-size: 36px;
+    color: #243247;
+    margin-bottom: 8px;
+}
+
+.credit-card p {
+    color: #8491a3;
+    font-size: 14px;
+}
+
+.balance-card {
+    border-left-color: #2563eb;
+}
+
+.earned-card {
+    border-left-color: #16a34a;
+}
+
+.spent-card {
+    border-left-color: #dc2626;
+}
+
+.transaction-section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.transaction-section h3 {
+    color: #243247;
+    font-size: 21px;
+    margin-bottom: 22px;
+}
+
+.transaction-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.transaction-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.transaction-table th {
+    background: #f1f5f9;
+    color: #475569;
+    padding: 14px;
+    font-size: 14px;
+}
+
+.transaction-table td {
+    padding: 15px 14px;
+    border-bottom: 1px solid #e5e7eb;
+    color: #475569;
+    font-size: 14px;
+}
+
+.transaction-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+.credit-type {
+    color: #15803d;
+    background: #dcfce7;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 12px;
+}
+
+.debit-type {
+    color: #b91c1c;
+    background: #fee2e2;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 12px;
+}
+
+.no-transactions {
+    text-align: center;
+    color: #8491a3;
+    padding: 30px;
+}
+
+.credits-loading {
+    text-align: center;
+    margin-top: 100px;
+    color: #475569;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .credits-container {
+        padding: 18px;
+    }
+
+    .credits-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .credits-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .transaction-section {
+        padding: 15px;
+    }
+}

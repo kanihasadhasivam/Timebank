@@ -1,0 +1,372 @@
+
+/* ==============================
+   CLASS SESSIONS PAGE
+================================ */
+
+.class-sessions-page {
+    min-height: 100vh;
+    background: #f4f8f8;
+    padding: 30px 40px;
+    box-sizing: border-box;
+}
+
+.class-sessions-container {
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+/* ==============================
+   BACK TO DASHBOARD
+================================ */
+
+.back-dashboard-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #ffffff;
+    color: #008b8b;
+    border: 1px solid #008b8b;
+    padding: 11px 20px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 22px;
+    transition: all 0.3s ease;
+}
+
+.back-dashboard-btn:hover {
+    background: #008b8b;
+    color: #ffffff;
+    transform: translateX(-3px);
+}
+
+/* ==============================
+   PAGE HEADING
+================================ */
+
+.class-sessions-container h1 {
+    font-size: 30px;
+    color: #006f70;
+    margin: 0 0 8px;
+    font-weight: 700;
+}
+
+.page-description {
+    color: #777777;
+    font-size: 15px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+/* ==============================
+   SUCCESS / ERROR MESSAGE
+================================ */
+
+.session-message {
+    background: #e8f7f3;
+    color: #08745f;
+    border: 1px solid #b5e2d5;
+    padding: 13px 16px;
+    border-radius: 7px;
+    margin-bottom: 22px;
+    font-size: 14px;
+}
+
+/* ==============================
+   SCHEDULE CLASS SECTION
+================================ */
+
+.schedule-class-section {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    margin-bottom: 35px;
+}
+
+.schedule-class-section h2 {
+    color: #006f70;
+    font-size: 22px;
+    margin: 0 0 25px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+/* ==============================
+   FORM LABELS
+================================ */
+
+.schedule-class-section label {
+    display: block;
+    color: #333333;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* ==============================
+   FORM INPUTS
+================================ */
+
+.schedule-class-section input,
+.schedule-class-section select,
+.schedule-class-section textarea {
+    display: block;
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #d5dddd;
+    border-radius: 7px;
+    box-sizing: border-box;
+    margin-bottom: 20px;
+    font-size: 14px;
+    font-family: inherit;
+    color: #333333;
+    background: #ffffff;
+    transition: border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.schedule-class-section input:focus,
+.schedule-class-section select:focus,
+.schedule-class-section textarea:focus {
+    outline: none;
+    border-color: #008b8b;
+    box-shadow: 0 0 0 3px rgba(0, 139, 139, 0.10);
+}
+
+.schedule-class-section textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.schedule-class-section input::placeholder,
+.schedule-class-section textarea::placeholder {
+    color: #aaaaaa;
+}
+
+/* ==============================
+   SCHEDULE BUTTON
+================================ */
+
+.schedule-class-section button[type="submit"] {
+    display: inline-block;
+    background: #008b8b;
+    color: #ffffff;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.schedule-class-section button[type="submit"]:hover {
+    background: #006f70;
+    box-shadow: 0 4px 10px rgba(0, 139, 139, 0.2);
+}
+
+.schedule-class-section button[type="submit"]:disabled {
+    background: #9abbbb;
+    cursor: not-allowed;
+    box-shadow: none;
+}
+
+/* ==============================
+   SCHEDULED CLASSES
+================================ */
+
+.sessions-list-section {
+    margin-top: 35px;
+}
+
+.sessions-list-section h2 {
+    color: #006f70;
+    font-size: 23px;
+    margin-bottom: 22px;
+}
+
+/* ==============================
+   SESSION GRID
+================================ */
+
+.sessions-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+/* ==============================
+   SESSION CARD
+================================ */
+
+.session-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 11px;
+    border: 1px solid #e6eeee;
+    border-left: 5px solid #008b8b;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+    min-width: 0;
+}
+
+.session-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.09);
+}
+
+.session-card h3 {
+    color: #006f70;
+    font-size: 19px;
+    margin: 0 0 18px;
+    overflow-wrap: anywhere;
+}
+
+.session-card p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 9px 0;
+    overflow-wrap: anywhere;
+}
+
+.session-card p strong {
+    color: #333333;
+    font-weight: 600;
+}
+
+/* ==============================
+   MEETING INFORMATION
+================================ */
+
+.meeting-info {
+    background: #f0fafa;
+    border: 1px solid #d8eeee;
+    border-radius: 8px;
+    padding: 17px;
+    margin-top: 18px;
+}
+
+.meeting-info > strong {
+    display: block;
+    color: #006f70;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+/* ==============================
+   JOIN MEETING BUTTON
+================================ */
+
+.join-meeting-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background: #008b8b;
+    color: #ffffff !important;
+    text-decoration: none !important;
+    padding: 11px 20px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    margin-top: 3px;
+}
+
+.join-meeting-btn:hover {
+    background: #006f70;
+    color: #ffffff !important;
+    box-shadow: 0 4px 10px rgba(0, 139, 139, 0.2);
+    transform: translateY(-2px);
+}
+
+/* ==============================
+   ZOOM PASSCODE
+================================ */
+
+.meeting-info p {
+    margin: 14px 0 0;
+    color: #555555;
+    font-size: 14px;
+}
+
+.meeting-info p strong {
+    color: #006f70;
+}
+
+/* ==============================
+   NO SESSIONS
+================================ */
+
+.no-sessions {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 9px;
+    color: #777777;
+    text-align: center;
+    border: 1px solid #eeeeee;
+    font-size: 14px;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 768px) {
+
+    .class-sessions-page {
+        padding: 20px;
+    }
+
+    .class-sessions-container h1 {
+        font-size: 25px;
+    }
+
+    .schedule-class-section {
+        padding: 22px;
+    }
+
+    .sessions-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .session-card {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .class-sessions-page {
+        padding: 15px;
+    }
+
+    .class-sessions-container h1 {
+        font-size: 23px;
+    }
+
+    .schedule-class-section {
+        padding: 17px;
+    }
+
+    .schedule-class-section h2,
+    .sessions-list-section h2 {
+        font-size: 20px;
+    }
+
+    .schedule-class-section button[type="submit"] {
+        width: 100%;
+    }
+
+    .join-meeting-btn {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .back-dashboard-btn {
+        font-size: 13px;
+    }
+}

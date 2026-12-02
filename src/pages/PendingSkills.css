@@ -1,0 +1,335 @@
+
+.pending-container {
+    min-height: 100vh;
+    padding: 30px;
+    background: #f4f7f9;
+}
+
+.pending-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.pending-header h2 {
+    color: #243247;
+    font-size: 27px;
+}
+
+.pending-header button {
+    padding: 10px 18px;
+    background: #243247;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.pending-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 22px;
+}
+
+.pending-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 5px solid #f59e0b;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.pending-card h3 {
+    color: #243247;
+    margin-bottom: 15px;
+}
+
+.pending-card p {
+    color: #64748b;
+    font-size: 14px;
+    margin: 12px 0;
+}
+
+.pending-status {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 6px 12px;
+    background: #fef3c7;
+    color: #92400e;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.no-pending {
+    text-align: center;
+    padding: 50px;
+    background: white;
+    border-radius: 12px;
+    color: #64748b;
+}
+
+@media (max-width: 600px) {
+    .pending-container {
+        padding: 18px;
+    }
+
+    .pending-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+}
+
+
+
+.skill-action-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.skill-action-buttons button {
+    flex: 1;
+    padding: 11px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.skill-action-buttons button:first-child {
+    background: #0d9488;
+}
+
+.skill-action-buttons button:first-child:hover {
+    background: #0f766e;
+}
+
+.skill-action-buttons button:last-child {
+    background: #dc2626;
+}
+
+.skill-action-buttons button:last-child:hover {
+    background: #b91c1c;
+}
+
+
+.pending-container {
+    min-height: 100vh;
+    padding: 30px;
+    background: #f4f7f9;
+}
+
+/* Header */
+
+.pending-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.pending-header h2 {
+    color: #243247;
+    font-size: 27px;
+}
+
+.pending-header button {
+    padding: 10px 18px;
+    background: #243247;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.pending-header button:hover {
+    background: #344a66;
+}
+
+/* Skill Cards */
+
+.pending-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 22px;
+}
+
+.pending-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 5px solid #f59e0b;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.pending-card h3 {
+    color: #243247;
+    margin-bottom: 15px;
+}
+
+.pending-card p {
+    color: #64748b;
+    font-size: 14px;
+    margin: 12px 0;
+}
+
+.pending-status {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 6px 12px;
+    background: #fef3c7;
+    color: #92400e;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Approve and Reject */
+
+.skill-action-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.skill-action-buttons button {
+    flex: 1;
+    padding: 11px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.skill-action-buttons button:first-child {
+    background: #0d9488;
+}
+
+.skill-action-buttons button:first-child:hover {
+    background: #0f766e;
+}
+
+.skill-action-buttons button:last-child {
+    background: #dc2626;
+}
+
+.skill-action-buttons button:last-child:hover {
+    background: #b91c1c;
+}
+
+/* Confirmation Popup */
+
+.confirm-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+.confirm-popup {
+    width: 100%;
+    max-width: 420px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+    animation: popupShow 0.2s ease;
+}
+
+.confirm-popup h3 {
+    color: #243247;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.confirm-popup p {
+    color: #64748b;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.confirm-popup strong {
+    color: #243247;
+}
+
+.confirm-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.confirm-buttons button {
+    flex: 1;
+    padding: 11px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.confirm-buttons button:first-child {
+    background: #0d9488;
+}
+
+.confirm-buttons button:last-child {
+    background: #64748b;
+}
+
+.confirm-buttons button:hover {
+    opacity: 0.85;
+}
+
+@keyframes popupShow {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Empty State */
+
+.no-pending {
+    text-align: center;
+    padding: 50px;
+    background: white;
+    border-radius: 12px;
+    color: #64748b;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+    .pending-container {
+        padding: 18px;
+    }
+
+    .pending-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .confirm-buttons {
+        flex-direction: column;
+    }
+}
+

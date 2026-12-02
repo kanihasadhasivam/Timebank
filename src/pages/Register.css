@@ -1,0 +1,139 @@
+
+.register-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  background: #eaf4f5;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.register-box {
+  width: 100%;
+  max-width: 470px;
+  background: #ffffff;
+  padding: 35px 40px;
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 30px rgba(0, 50, 60, 0.09);
+}
+
+.register-box h2 {
+  color: #087e80;
+  font-size: 30px;
+  text-align: center;
+  margin-bottom: 7px;
+}
+
+.register-subtitle {
+  color: #71838a;
+  font-size: 13px;
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.register-box h3 {
+  color: #173c40;
+  font-size: 23px;
+  margin-bottom: 8px;
+}
+
+.register-description {
+  color: #71838a;
+  font-size: 13px;
+  margin-bottom: 22px;
+}
+
+.register-box label {
+  color: #25474b;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+.register-box input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #d4e0e3;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+.register-box input:focus {
+  border-color: #07999b;
+  box-shadow: 0 0 0 3px rgba(7, 153, 155, 0.12);
+}
+
+.register-box button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 5px;
+  background: linear-gradient(135deg, #159b9d, #08777a);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.register-box button:hover {
+  background: #06686b;
+}
+
+.register-box button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.register-error,
+.register-success {
+  padding: 11px;
+  border-radius: 7px;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.register-error {
+  color: #d62828;
+  background: #fff0f0;
+  border: 1px solid #ffcaca;
+}
+
+.register-success {
+  color: #087e45;
+  background: #edfff4;
+  border: 1px solid #b8edca;
+}
+
+.register-login-link {
+  text-align: center;
+  margin-top: 20px;
+  color: #71838a;
+  font-size: 13px;
+}
+
+.register-login-link a {
+  color: #078b8d;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.register-login-link a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 500px) {
+  .register-container {
+    padding: 15px;
+  }
+
+  .register-box {
+    padding: 28px 22px;
+  }
+}

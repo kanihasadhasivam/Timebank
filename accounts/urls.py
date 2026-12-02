@@ -1,0 +1,43 @@
+
+from django.urls import path
+from .views import (
+    RegisterView,
+    SkillListCreateView,
+    SkillApprovalView,
+    SkillRejectionView,
+    CheckRoleView,
+    ExchangeRequestListCreateView,
+    ExchangeRequestUpdateView,
+    TimeTransactionView,
+    ClassSessionListCreateView,
+    ProfileView,
+    ProfileUpdateView,
+    DeleteAccountView,ChangePasswordView,user_list,user_detail,common_dashboard,browse_skills,ExchangeRequestClearView,
+    GenerateCompletionCodeView,SubmitCompletionCodeView,CompleteExchangeRequestView,ConfirmCompletionCodeView,CategoryListCreateView,CategoryDetailView
+)
+urlpatterns = [
+    path('register/', RegisterView, name='register'),
+    path('skills/', SkillListCreateView, name='skill-list-create'),
+    path('skills/<int:pk>/approve/', SkillApprovalView, name='skill-approve'),
+    path('check-role/', CheckRoleView, name='check-role'),
+    path('skills/<int:pk>/reject/', SkillRejectionView, name='skill-reject'),
+    path('exchange-requests/', ExchangeRequestListCreateView, name='exchange-requests'),
+    path('exchange-requests/<int:pk>/update/', ExchangeRequestUpdateView, name='exchange-request-update'),
+    path('transactions/', TimeTransactionView, name='transactions'),
+    path('profile/', ProfileView, name='profile'),
+    path('profile/update/', ProfileUpdateView, name='profile-update'),
+    path('users/<int:pk>/delete/', DeleteAccountView, name='delete-account'),
+    path('change-password/', ChangePasswordView, name='change-password'),
+    path('users/', user_list, name='user-list'),
+    path('users/<int:pk>/', user_detail, name='user-detail'),
+    path('dashboard/', common_dashboard, name='common-dashboard'),
+    path('browse-skills/', browse_skills, name='browse-skills'),
+    path('class-sessions/', ClassSessionListCreateView, name='class-sessions'),
+    path('exchange-requests/clear/<str:request_type>/',ExchangeRequestClearView,name='clear-exchange-requests'),
+    path('exchange-requests/<int:pk>/generate-code/',GenerateCompletionCodeView,name='generate-completion-code',),
+    path('exchange-requests/<int:pk>/submit-code/',SubmitCompletionCodeView,name='submit-completion-code'),
+    path('exchange-requests/<int:pk>/complete/',CompleteExchangeRequestView,name='complete-exchange-request'),
+    path('exchange-requests/<int:pk>/confirm-code/',ConfirmCompletionCodeView,name='confirm-completion-code'),
+    path('categories/', CategoryListCreateView, name='category-list'),
+    path('categories/<int:pk>/', CategoryDetailView, name='category-detail'),
+]

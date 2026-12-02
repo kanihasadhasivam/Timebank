@@ -1,16 +1,97 @@
-# React + Vite
+# Time Bank – Skill Exchange Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## Project Description
+Time Bank is a web-based skill exchange platform that allows members to share their skills and learn new skills from others without using money.
 
-Currently, two official plugins are available:
+The platform follows a time-credit system where one hour of service equals one time credit. Members can exchange their knowledge and skills while building a supportive learning community.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
 
-## React Compiler
+**Frontend:**
+- React.js
+- Vite
+- HTML
+- CSS
+- JavaScript
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Backend:**
+- Python
+- Django
+- Django REST Framework
+- MySQL
+- JWT Authentication
 
-## Expanding the Oxlint configuration
+## User Roles
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+1. **Admin**
+   - Manage users
+   - Manage skill categories
+   - Monitor transactions
+   - View platform activities
+
+2. **Member**
+   - Register and log in
+   - Add and manage skills
+   - Browse available skills
+   - Send and receive exchange requests
+   - Earn and spend time credits
+   - Schedule online classes
+
+3. **Verifier**
+   - Review pending skills
+   - Approve or reject submitted skills
+   - Monitor approved skills
+
+## Key Features
+
+- Role-based authentication
+- Skill posting and browsing
+- Skill verification system
+- Skill exchange requests
+- Time credit management
+- Automatic credit transactions upon completed exchanges
+- Online class scheduling
+- Google Meet and Zoom meeting support
+- User and category management
+- Transaction history
+- Role-based dashboards
+
+## Time Credit System
+
+- 1 hour of service = 1 time credit.
+- Members spend credits when receiving a service.
+- Members earn credits when providing a service.
+- Credits are transferred after successful exchange completion.
+- No monetary transactions are involved.
+
+## Project Structure
+
+```text
+TimeBank/
+├── backend/
+│   ├── accounts/
+│   ├── manage.py
+│   └── requirements.txt
+│
+└── frontend/
+    ├── src/
+    ├── public/
+    ├── index.html
+    ├── package.json
+    └── vite.config.js
+```
+
+## Future Enhancements
+- Notification system
+- Member ratings and feedback
+- Advanced skill recommendations
+- Community engagement features
+
+## Project Goal
+
+To create a collaborative community where people can exchange knowledge, share skills, and learn from one another through a time-based credit system without money.
+
+---
+
+**Project Name:** Time Bank  
+**Project Type:** Full Stack Web Application

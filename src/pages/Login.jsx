@@ -2,7 +2,7 @@
 import { useState } from "react";
 import { useNavigate, Link } from "react-router-dom";
 import "./Login.css";
-
+import API_BASE_URL from "../api";
 import exchangeImage from "../assets/timebank-exchange.png";
 
 export default function Login() {
@@ -20,8 +20,8 @@ export default function Login() {
     setLoading(true);
 
     try {
-      const response = await fetch(
-        "http://127.0.0.1:8000/timebank/login/",
+      const response =await fetch(
+        `${API_BASE_URL}/login/`,
         {
           method: "POST",
           headers: {
@@ -42,7 +42,7 @@ if (!response.ok || !data.access) {
 
 // Check user role
 const roleResponse = await fetch(
-  "http://127.0.0.1:8000/timebank/check-role/",
+  `${API_BASE_URL}/check-role/`,
   {
     method: "GET",
     headers: {
